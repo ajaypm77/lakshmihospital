@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Hospital Management</h1>
+    <table>
+        
+        <tr>
+           <th>doctor_name</th> 
+            <th>doctor_img</th>
+            <th>doctor_name</th>
+        </tr>
+        {% for i in data %}
+        <tr>
+            <td>{{i.doctor_name}}</td>
+            <td><img src="{{i.doctor_img.url}}" alt="" height="50" width="50"></td>
+            <td>{{i.doctor_name}}</td>
+        </tr>
+        {% endfor %}
+        
+    </table>
+</body>
+</html>
